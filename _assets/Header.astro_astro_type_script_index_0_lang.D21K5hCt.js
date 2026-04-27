@@ -1,0 +1,1 @@
+import{a as e}from"./audio.DR4lfrSW.js";const t=document.getElementById("audio-toggle");t&&(t.setAttribute("aria-pressed",String(e.isEnabled)),t.addEventListener("click",()=>{const i=e.toggle();t.setAttribute("aria-pressed",String(i))}));
